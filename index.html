@@ -4,28 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ksenia Bataeva</title>
-  <meta name="description" content="Ksenia Bataeva — applied ML and ML infrastructure. Building systems that hold up after the demo.">
+  <meta name="description" content="Ksenia Bataeva — applied ML and ML infrastructure. I take problems apart before I commit to a solution.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
     <header class="hero">
       <h1>Ksenia Bataeva</h1>
-      <p class="tagline">I build machine learning systems that still work after the demo is over.</p>
+      <p class="tagline">I take problems apart before I commit to a solution — then build the version that holds up in production.</p>
     </header>
 
     <section class="statement">
       <p>
-        Most machine learning work that matters is invisible. It's the pipeline that
-        never pages anyone at 3am, the model that keeps predicting quietly instead of
-        drifting, the retraining job nobody has to think about. I care more about that
-        kind of work than the kind that looks good in a slide deck.
+        I work in machine learning, across the whole height of it: modeling the problem,
+        and building the infrastructure that keeps the model alive. I don't treat those
+        as separate jobs. The interesting decisions live in the seam between them — and
+        so do most of the failures.
       </p>
       <p>
-        My focus sits at the join between applied ML and the infrastructure that keeps
-        it alive — modeling the problem correctly, then building the boring, reliable
-        machinery underneath it so the interesting part of the problem gets the
-        attention, not the plumbing.
+        That range wasn't a plan. Each layer — data, models, backend, ops — got learned
+        because something I was responsible for needed it. The result is that I can
+        follow a problem wherever it goes, from low-level plumbing to the strategic
+        question of whether it's worth solving at all, without handing it off at the
+        boundary.
       </p>
     </section>
 
@@ -33,19 +34,27 @@
       <h2>How I work</h2>
       <ul>
         <li>
-          <h3>Start from the failure mode</h3>
-          <p>Before I build the happy path, I want to know how this breaks in
-          production — silently, at 3x scale, with dirty input. Design follows from there.</p>
+          <h3>Decompose before committing</h3>
+          <p>When there's an architecture or tooling choice, I line up the real
+          candidates and interrogate their tradeoffs. The popular option gets no
+          points for being popular.</p>
         </li>
         <li>
-          <h3>Ship the boring version first</h3>
-          <p>A simple model with solid monitoring beats a clever one nobody can debug.
-          Sophistication is earned once the basics hold.</p>
+          <h3>Know what must be deterministic</h3>
+          <p>Some things can be probabilistic and generative. Some things have to be
+          verifiable, every time. I keep a hard line between the two — even when
+          blurring it would be more convenient.</p>
         </li>
         <li>
-          <h3>A rewrite is not a compliment</h3>
-          <p>If a system needs constant rewriting to keep working, it was designed
-          wrong the first time. I'd rather spend the extra week upfront.</p>
+          <h3>Research before building</h3>
+          <p>Prior art, industry standards, the economics of the field — I want to
+          know what already exists and why it's shaped that way before I open an
+          editor. A blank page is rarely the right starting point.</p>
+        </li>
+        <li>
+          <h3>A stance, not a survey</h3>
+          <p>Listing options isn't an answer. I'll tell you what I'd do and how
+          confident I am — and keep those two things separate.</p>
         </li>
       </ul>
     </section>
